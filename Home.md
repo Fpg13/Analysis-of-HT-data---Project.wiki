@@ -20,3 +20,9 @@ Seminar 1. We have introduced our project to the class. We have made a brief int
 We have had a group meeting to discuss how to start working on the project and what goals we should achieve for the second seminar the end of this week. 
 
 The first thing is to download the 8 files we have (4 E15.5 RNA-seq data files and 4 P29 RNA-seq data files). Since these files are too big, we have used Uppmax to download them using the *wget* tool. Then we have performed quality control of each file by using the *fastqc* tool that is already available in Uppmax; *multiqc* has also been used to gather all the quality control graphs into a single report. Next, we have to read some literature to determine which thresholds we should apply to improve the quality of the data (trimming, adapters removal...).
+
+**Wednesday 5 December 2018**
+
+This time I have been working on trimming of the bad quality reads. Since we were not sure about when to tream, we have contacted Siddharth 
+
+![]( /home/fernando/Desktop/Screenshot from 2018-12-06 11-52-17.png)
