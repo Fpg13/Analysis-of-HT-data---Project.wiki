@@ -30,3 +30,7 @@ Once we have all the read files with a good quality, it is possible to proceed w
 **Thursday 6 December 2018**
 
 We have met to explain to each other the achievements we have made and how we have done it. Then, we have also put everything together and work on the presentation for Seminar 2 that we have tomorrow. We have split the parts according to what we have been working on and practiced it several times to make sure we do not overlap.
+
+**Friday 14 December 2018**
+
+We have attended Seminar 3 and we have gotten some hints about how a good poster should look. Also, we saw some bad examples of posters, so that we know what kind of mistakes, structures or details we should avoid when making the poster for our project. After this class, our group has been discussing how we should split the work for the Christmas break and when we should be done with the poster. 
