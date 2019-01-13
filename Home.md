@@ -34,3 +34,9 @@ We have met to explain to each other the achievements we have made and how we ha
 **Friday 14 December 2018**
 
 We have attended Seminar 3 and we have gotten some hints about how a good poster should look. Also, we saw some bad examples of posters, so that we know what kind of mistakes, structures or details we should avoid when making the poster for our project. After this class, our group has been discussing how we should split the work for the Christmas break and when we should be done with the poster. 
+
+**Christmas break**
+
+During this break we have continued working on the project. First, we focused on finished all the steps that were left, which included differential expression analysis with DESeq2 and Gene Set Enrichment using the piano package.
+
+Once these two last steps were performed, we started working on the poster. We wanted to make it clear, with not too much text and visually attractive. Thus, we made a background a workflow section and then presented the two main results we had gotten from this project: a volcano plot showing the differentially expressed genes between embryo and postnatal mice liver samples, and the gene set enrichment analysis boxplot. Finally, we wrapped up by presenting the main conclusions from this project and what can be done in the future to further understand why this differential expression of certain genes is taking place.
