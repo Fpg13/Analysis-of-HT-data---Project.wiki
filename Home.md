@@ -25,7 +25,7 @@ The first thing is to download the 8 files we have (4 E15.5 RNA-seq data files a
 
 This time I have been working on trimming of the bad quality reads. Since we were not sure about when it was actually necessary to trim, we have contacted Siddharth attaching the "Per base sequence quality" graphs of those read files whose last bases had a bad quality. Once he agreed that it would be nice to trim some regions, I did this on Galaxy taking into account that in most cases both R1 and R2 reads of paired-end sequencing are required to be uniform (so they were trimmed the same length). It was just necessary to upload the files to this platform and select the regions that I was interested in trimming. The only problem with this is the time it takes both uploading the files and downloading the trimmed ones. 
 
-Once we have all the read files with a good quality, it is possible to proceed with HISAT2 in order to align these reads to a reference genome.
+Once we have all the read files with a good quality, it is possible to proceed with HISAT2. This is a very fast and sensitive tool that we used in order to align these reads to a reference genome.
 
 **Thursday 6 December 2018**
 
